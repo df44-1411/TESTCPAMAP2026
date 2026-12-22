@@ -2,6 +2,7 @@ import operator
 import re
 
 search_terms = {
+    "Army Judging Board": "#485CC7",
     "Magma Clan": "#c92b1d",
     "Steam Empire": "#dddddd",
     "Pizzaioli of Club Penguin": "#FC7E00",
