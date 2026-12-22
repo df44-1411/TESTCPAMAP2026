@@ -617,8 +617,7 @@ var mapData = [
     "continent": "Tundropa",
     "type": "NORMAL",
     "controller": "Freeland",
-    "underInvasion": true,
-    "attackerColor": "#FC7E00"
+    "underInvasion": false
   },
   {
     "id": "id69",
