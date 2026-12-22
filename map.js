@@ -971,6 +971,9 @@ Highcharts.mapChart('container', {
 function(chart) {
   // Loop para adicionar as classes CSS (.WV, .ACP, etc)
   chart.series[0].points.forEach(function(point) {
+    if (point.controller === "Army Judging Board"){
+        point.graphic.addClass('AJB');
+    }
     if (point.controller === "Magma Clan"){
         point.graphic.addClass('MC');
     }
