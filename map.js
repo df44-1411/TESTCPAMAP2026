@@ -125,8 +125,7 @@ var mapData = [
     "continent": "Mammothica",
     "type": "NORMAL",
     "controller": "Freeland",
-    "underInvasion": true,
-    "attackerColor": "#2d0b7d"
+    "underInvasion": false
   },
   {
     "id": "id14",
